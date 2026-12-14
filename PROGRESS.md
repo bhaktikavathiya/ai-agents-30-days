@@ -3,7 +3,7 @@
 **Rules:** type the code myself, 1-2 hours a day, commit at the end of every day.
 
 ## Week 1: Python for scripts
-- [ ] Day 1: Setup. Script that prints every file in a folder.
+- [x] Day 1: Setup. Script that prints every file in a folder.
 - [ ] Day 2: Core Python. Count files by extension.
 - [ ] Day 3: `pathlib` and `shutil`. Downloads sorter v1.
 - [ ] Day 4: `try/except` and logging. Handle duplicates and locked files.
