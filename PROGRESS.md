@@ -4,8 +4,8 @@
 
 ## Week 1: Python for scripts
 - [x] Day 1: Setup. Script that prints every file in a folder.
-- [ ] Day 2: Core Python. Count files by extension.
-- [ ] Day 3: `pathlib` and `shutil`. Downloads sorter v1.
+- [x] Day 2: Core Python. Count files by extension.
+- [x] Day 3: `pathlib` and `shutil`. Downloads sorter v1.
 - [ ] Day 4: `try/except` and logging. Handle duplicates and locked files.
 - [ ] Day 5: JSON. Log everything the sorter moved.
 - [ ] Day 6: `requests`. Call a free public API.
