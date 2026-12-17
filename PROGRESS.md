@@ -7,7 +7,7 @@
 - [x] Day 2: Core Python. Count files by extension.
 - [x] Day 3: `pathlib` and `shutil`. Downloads sorter v1.
 - [x] Day 4: `try/except` and logging. Handle duplicates and locked files.
-- [ ] Day 5: JSON. Log everything the sorter moved.
+- [x] Day 5: JSON. Log everything the sorter moved.
 - [ ] Day 6: `requests`. Call a free public API.
 - [ ] Day 7: Mini project. Sorter driven by a JSON config.
 
