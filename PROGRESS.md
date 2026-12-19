@@ -8,8 +8,8 @@
 - [x] Day 3: `pathlib` and `shutil`. Downloads sorter v1.
 - [x] Day 4: `try/except` and logging. Handle duplicates and locked files.
 - [x] Day 5: JSON. Log everything the sorter moved.
-- [ ] Day 6: `requests`. Call a free public API.
-- [ ] Day 7: Mini project. Sorter driven by a JSON config.
+- [x] Day 6: `requests`. Call a free public API.
+- [x] Day 7: Mini project. Sorter driven by a JSON config.
 
 ## Week 2: Talking to a model, then tools
 - [ ] Day 8: Install Ollama. Get a Gemini API key.

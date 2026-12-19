@@ -1,0 +1,18 @@
+{
+    "test_folder": "C:/Users/admin/OneDrive/Desktop/sorter-test",
+    "is_dry_run": true,
+    "folder_for_extension": {
+        ".jpg": "Images",
+        ".png": "Images",
+        ".jpeg": "Images",
+        ".mp4": "Videos",
+        ".mov": "Videos",
+        ".pdf": "Documents",
+        ".txt": "Documents",
+        ".docx": "Documents",
+        ".zip": "Archives",
+        ".exe": "Programs",
+        ".mp3": "Audio"
+    },
+    "default_folder": "Other"
+}
