@@ -12,7 +12,7 @@
 - [x] Day 7: Mini project. Sorter driven by a JSON config.
 
 ## Week 2: Talking to a model, then tools
-- [ ] Day 8: Install Ollama. Get a Gemini API key.
+- [x] Day 8: Install Ollama. Get a Gemini API key.
 - [ ] Day 9: First model call. Terminal chatbot.
 - [ ] Day 10: System prompts and JSON output. Caption generator.
 - [ ] Day 11: Parse bad JSON safely and retry.
