@@ -13,7 +13,7 @@
 
 ## Week 2: Talking to a model, then tools
 - [x] Day 8: Install Ollama. Get a Gemini API key.
-- [ ] Day 9: First model call. Terminal chatbot.
+- [x] Day 9: First model call. Terminal chatbot.
 - [ ] Day 10: System prompts and JSON output. Caption generator.
 - [ ] Day 11: Parse bad JSON safely and retry.
 - [ ] Day 12: Write a `list_files` tool and describe it to the model.
