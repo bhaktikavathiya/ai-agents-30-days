@@ -17,7 +17,7 @@
 - [x] Day 10: System prompts and JSON output. Caption generator.
 - [x] Day 11: Parse bad JSON safely and retry.
 - [x] Day 12: Write a `list_files` tool and describe it to the model.
-- [ ] Day 13: Full tool call round trip.
+- [x] Day 13: Full tool call round trip.
 - [ ] Day 14: Mini project. Q&A bot over a folder with 3 tools.
 
 ## Week 3: The agent loop, then n8n
