@@ -18,7 +18,7 @@
 - [x] Day 11: Parse bad JSON safely and retry.
 - [x] Day 12: Write a `list_files` tool and describe it to the model.
 - [x] Day 13: Full tool call round trip.
-- [ ] Day 14: Mini project. Q&A bot over a folder with 3 tools.
+- [x] Day 14: Mini project. Q&A bot over a folder with 3 tools.
 
 ## Week 3: The agent loop, then n8n
 - [ ] Day 15: Write the loop by hand with a step limit and timeout.
