@@ -35,3 +35,17 @@ def count_files(folder_path: str):
             file_counter += 1
 
     return file_counter
+
+def read_file(file_path: str):
+    """Read the text inside a file and return the beginning of it.
+
+    Args:
+        file_path: The full path of the file to read.
+    """
+    file = Path(file_path)
+    
+    if not file.exists():
+        return "That file does not exist."
+
+    file_text = file.read_text(encoding="utf-8", errors="ignore")
+    return file_text[:2000]
